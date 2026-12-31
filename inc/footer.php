@@ -2,55 +2,55 @@
         <footer id="site-footer">
             <div class="container justify-content-start footer-bg-color"
                 style="background-color:#fff;border-radius:30px;">
-                <div class="row p-4 w-100 m-0">
+                <div class="row p-4 p-lg-5 w-100 m-0 g-4">
                     <div
-                        class="col-lg-4 col-md-6 col-sm-12 d-flex content-center flex-column align-items-center mb-4 mb-lg-0">
+                        class="col-lg-3 col-md-12 col-sm-12 d-flex flex-column align-items-center align-items-lg-start justify-content-center mb-3 mb-lg-0">
                         <img src="<?= SITE_URL ?>uploads/<?= $profile['pro_logo']; ?>" alt="Yuccabe Planters Logo" class="footer-logo"
-                            style="width:185px;height:50px;position:relative;top:-5px;">
-                        <img src="<?= SITE_URL ?>img/Make-in-India-logo.png" alt="Make in India" class="footer-logo"
-                            style="width:185px;height:90px;position:relative;top:-5px;">
+                            style="width:185px;height:50px;">
+                        <img src="<?= SITE_URL ?>img/Make-in-India-logo.png" alt="Make in India" class="footer-logo mt-2"
+                            style="width:185px;height:90px;">
                     </div>
                     <div
-                        class="col-lg-8 col-md-12 col-sm-12 d-flex flex-column flex-md-row flex-wrap footer_menu gap-4 gap-md-0">
-                        <div class="col-12 col-md-4 col-lg-2">
+                        class="col-lg-9 col-md-12 col-sm-12 d-flex flex-column flex-md-row justify-content-md-between footer_menu gap-4 gap-md-3">
+                        <div class="flex-shrink-0">
                             <div class="d-grid justify-content-center justify-content-md-start">
-                                <div class="text-center text-md-start">
-                                    <h2 style="font-size:25px;">Explore</h2>
+                                <div class="text-center text-md-start mb-2">
+                                    <h2 style="font-size:22px; margin-bottom:0;">Explore</h2>
                                 </div>
-                                <div class="d-flex flex-column align-items-center align-items-md-start gap-1">
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-2">
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>services">Services</a>
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>explore">Collections</a>
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>blogs">Blogs</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 col-lg-2">
+                        <div class="flex-shrink-0">
                             <div class="d-grid justify-content-center justify-content-md-start">
-                                <div class="text-center text-md-start">
-                                    <h2 style="font-size:25px;">Company</h2>
+                                <div class="text-center text-md-start mb-2">
+                                    <h2 style="font-size:22px; margin-bottom:0;">Company</h2>
                                 </div>
-                                <div class="d-flex flex-column align-items-center align-items-md-start gap-1">
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-2">
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>about-us">About Us</a>
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>explore">Explore</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 col-lg-2">
+                        <div class="flex-shrink-0">
                             <div class="d-grid justify-content-center justify-content-md-start">
-                                <div class="text-center text-md-start">
-                                    <h2 style="font-size:25px;">Support</h2>
+                                <div class="text-center text-md-start mb-2">
+                                    <h2 style="font-size:22px; margin-bottom:0;">Support</h2>
                                 </div>
-                                <div class="d-flex flex-column align-items-center align-items-md-start gap-1">
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-2">
                                     <a class="Link_default__VBYZf" href="<?= SITE_URL ?>contact">Contact Us</a>
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-12 col-lg-6 ps-lg-4">
+                        <div style="max-width:300px;">
                             <div class="d-grid justify-content-center justify-content-md-start">
                                 <div class="text-center text-md-start mb-2">
-                                    <h2 style="font-size:25px; margin-bottom:0;">Contact</h2>
+                                    <h2 style="font-size:22px; margin-bottom:0;">Contact</h2>
                                 </div>
-                                <div class="d-flex flex-column align-items-center align-items-md-start gap-3">
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-2">
                                     <div class="d-flex align-items-center gap-2">
                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; opacity:0.8;">
                                             <path d="M3 21h18"/>
@@ -68,7 +68,7 @@
                                             <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
                                             <circle cx="12" cy="10" r="3"/>
                                         </svg>
-                                        <span style="font-size:14px; line-height:1.5;">A-8 Shankar Garden Commercial Complex,<br>Vikaspuri, New Delhi - 110018</span>
+                                        <span style="font-size:14px; line-height:1.5;">A-8 Shankar Garden Commercial Complex, Vikaspuri, New Delhi - 110018</span>
                                     </div>
                                     <div class="d-flex align-items-center gap-2">
                                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; opacity:0.8;">
@@ -80,12 +80,12 @@
                             </div>
                         </div>
                     </div>
-                    <div class="row gap-1 copyright-socialmedia">
-                        <div class="col-lg-6 col-md-6 d-flex copyright-div">
-                            <p class="my-2 px-3" style="font-size:13px;">© <?= date('Y') ?> <a class="Link_default__VBYZf" href="#"
-                                    rel="noopener"> Yuccabe.</a></p>
+                    <div class="col-12 mt-4 pt-3 copyright-socialmedia d-flex flex-column flex-md-row align-items-center justify-content-between gap-2" style="border-top: 1px solid rgba(0,0,0,0.1);">
+                        <div class="d-flex copyright-div">
+                            <p class="m-0" style="font-size:13px;">© <?= date('Y') ?> <a class="Link_default__VBYZf" href="#"
+                                    rel="noopener"> Yuccabe Planters.</a></p>
                         </div>
-                        <div class="SiteFooter_socials__TI9kV col-lg-6 col-md-6 d-flex my-2">
+                        <div class="SiteFooter_socials__TI9kV d-flex justify-content-end m-0">
 <?php
 if($contact['con_instagram'] != ''){
 ?>
