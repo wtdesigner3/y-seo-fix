@@ -12,7 +12,7 @@
                     </div>
                     <div
                         class="col-lg-8 col-md-12 col-sm-12 d-flex flex-column flex-md-row flex-wrap footer_menu gap-4 gap-md-0">
-                        <div class="col-12 col-md-4 col-lg-3">
+                        <div class="col-12 col-md-4 col-lg-2">
                             <div class="d-grid justify-content-center justify-content-md-start">
                                 <div class="text-center text-md-start">
                                     <h2 style="font-size:25px;">Explore</h2>
@@ -24,7 +24,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 col-lg-3">
+                        <div class="col-12 col-md-4 col-lg-2">
                             <div class="d-grid justify-content-center justify-content-md-start">
                                 <div class="text-center text-md-start">
                                     <h2 style="font-size:25px;">Company</h2>
@@ -35,7 +35,7 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-4 col-lg-3">
+                        <div class="col-12 col-md-4 col-lg-2">
                             <div class="d-grid justify-content-center justify-content-md-start">
                                 <div class="text-center text-md-start">
                                     <h2 style="font-size:25px;">Support</h2>
@@ -45,15 +45,37 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="col-12 col-md-12 col-lg-3">
+                        <div class="col-12 col-md-12 col-lg-6 ps-lg-4">
                             <div class="d-grid justify-content-center justify-content-md-start">
-                                <div class="text-center text-md-start">
-                                    <h2 style="font-size:25px;">Contact</h2>
+                                <div class="text-center text-md-start mb-2">
+                                    <h2 style="font-size:25px; margin-bottom:0;">Contact</h2>
                                 </div>
-                                <div class="d-flex flex-column align-items-center align-items-md-start gap-1 text-center text-md-start">
-                                    <span style="font-size:14px; font-weight:600;">Yuccabe Planters</span>
-                                    <span style="font-size:14px;">A-8 Shankar Garden Commercial Complex, Vikaspuri, New Delhi - 110018</span>
-                                    <a class="Link_default__VBYZf" href="tel:+919971614977" style="font-size:14px;">+91 9971614977</a>
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-3">
+                                    <div class="d-flex align-items-center gap-2">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; opacity:0.8;">
+                                            <path d="M3 21h18"/>
+                                            <path d="M5 21V7l8-4v18"/>
+                                            <path d="M19 21V11l-6-4"/>
+                                            <path d="M9 9v.01"/>
+                                            <path d="M9 12v.01"/>
+                                            <path d="M9 15v.01"/>
+                                            <path d="M9 18v.01"/>
+                                        </svg>
+                                        <span style="font-size:14px; font-weight:600; line-height:1.4;">Yuccabe Planters</span>
+                                    </div>
+                                    <div class="d-flex align-items-start gap-2 text-start">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; margin-top:3px; opacity:0.8;">
+                                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                            <circle cx="12" cy="10" r="3"/>
+                                        </svg>
+                                        <span style="font-size:14px; line-height:1.5;">A-8 Shankar Garden Commercial Complex,<br>Vikaspuri, New Delhi - 110018</span>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-2">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0; opacity:0.8;">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                                        </svg>
+                                        <a class="Link_default__VBYZf" href="tel:+919971614977" style="font-size:14px; line-height:1.4;">+91 9971614977</a>
+                                    </div>
                                 </div>
                             </div>
                         </div>
