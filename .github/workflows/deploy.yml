@@ -26,6 +26,13 @@ jobs:
           port: 21
           security: loose
           server-dir: /public_html/
-          dangerous-clean-slate: false
+          dangerous-clean-slate: true
           state-name: .ftp-deploy-sync-state.json
           dry-run: false
+          exclude: |
+            **/.git*
+            **/.git*/**
+            img/**
+            livezip/**
+            videos/**
+            uploads/**
