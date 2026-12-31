@@ -45,6 +45,18 @@
                                 </div>
                             </div>
                         </div>
+                        <div class="col-12 col-md-12 col-lg-3">
+                            <div class="d-grid justify-content-center justify-content-md-start">
+                                <div class="text-center text-md-start">
+                                    <h2 style="font-size:25px;">Contact</h2>
+                                </div>
+                                <div class="d-flex flex-column align-items-center align-items-md-start gap-1 text-center text-md-start">
+                                    <span style="font-size:14px; font-weight:600;">Yuccabe Planters</span>
+                                    <span style="font-size:14px;">A-8 Shankar Garden Commercial Complex, Vikaspuri, New Delhi - 110018</span>
+                                    <a class="Link_default__VBYZf" href="tel:+919971614977" style="font-size:14px;">+91 9971614977</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                     <div class="row gap-1 copyright-socialmedia">
                         <div class="col-lg-6 col-md-6 d-flex copyright-div">
